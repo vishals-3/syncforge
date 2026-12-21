@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "syncforge"
+version = "0.1.0"
+description = "CRDT document sync: MV/LWW registers, PN-counter, OR-set, RGA text, causal delta anti-entropy"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
